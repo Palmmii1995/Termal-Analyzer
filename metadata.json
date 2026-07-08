@@ -1,0 +1,6 @@
+{
+  "name": "Transformer Inspection Report",
+  "description": "ระบบรายงานผลการตรวจสอบหม้อแปลงไฟฟ้า พร้อมระบุพิกัด GPS อัปโหลดรูปถ่ายหน้างาน และเชื่อมต่อ Google Sheets/Drive ผ่าน Google Apps Script",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
